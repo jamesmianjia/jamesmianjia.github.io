@@ -11,7 +11,7 @@ Panels Organized at Professional Conferences
 
 Peer-Reviewed Conference Presentations
 -----
-* American Pragmatics Association Conference (2022)
+* American Pragmatics Association Conference (2022, 2026)
 * Asian Association of Social Psychology Conference (2025)
 * East Asian Pragmatics Conference (2024, 2026)
 * International Association of Applied Linguistics Congress (2024)
@@ -27,9 +27,10 @@ Peer-Reviewed Conference Presentations
 * International Conference on (Im)Politeness (2019, 2021)
 * National Communication Association Conference (2019, 2020, 2021, 2022, 2023, 2024)
 
-Plenary Addresses
+Plenary/Featured Presentations at Professional Conferences
 -----
 * International Symposium on Language Science and Human Well-Being (2026)
+* Multidisciplinary Approaches to Language and Health Communication (2026)
 * China Pragmatics Association Conference (2025)
 
 Invited Talks
