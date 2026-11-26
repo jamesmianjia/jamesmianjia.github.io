@@ -27,8 +27,9 @@ Peer-Reviewed Conference Presentations
 * International Conference on (Im)Politeness (2019, 2021)
 * National Communication Association Conference (2019, 2020, 2021, 2022, 2023, 2024)
 
-Plenary/Featured Presentations at Professional Conferences
+Invited/Featured Presentations at Professional Conferences
 -----
+* International Consortium for Communication in Healthcare (IC4CH) Symposium (2026)
 * International Symposium on Language Science and Human Well-Being (2026)
 * Multidisciplinary Approaches to Language and Health Communication (2026)
 * China Pragmatics Association Conference (2025)
