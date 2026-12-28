@@ -36,7 +36,7 @@ Professional Service
 -----
 * Reviewer
   * _Applied Corpus Linguistics, Applied Linguistics, Discourse, Context & Media, East Asian Pragmatics, English for Specific Purposes, Frontiers in Public Health, Health Communication, International Review of Applied Linguistics in Language Teaching, International Journal of Cultural Studies, Journal of Computational Social Science, Journal of English for Academic Purposes, Journal of Historical Pragmatics, Journal of Politeness Research, Journal of Pragmatics, Language and Health, Language Sciences, Lingua, Pragmatics and Society, Scientometrics, Vaccine_
-  * Palgrave Macmillan, Routledge, Springer
+  * Bloomsbury, Palgrave Macmillan, Routledge, Springer
   * International Communication Association Conference, National Communication Association Conference
 * Executive Board Member, International Association of Language and Social Psychology, 2024–2028.
   * Regional Representative-Asia (2024–2028), President-Elect (2026–2028)
