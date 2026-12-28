@@ -50,6 +50,6 @@ Professional Memberships
 -----
 * China Pragmatics Association
 * International Association of Language and Social Psychology 
-* International Association of Pragmatics
 * International Communication Association
+* International Pragmatics Association
 * National Communication Association
