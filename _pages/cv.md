@@ -40,11 +40,10 @@ Professional Service
   * International Communication Association Conference, National Communication Association Conference
 * Executive Board Member, International Association of Language and Social Psychology, 2024–2028.
   * Regional Representative-Asia (2024–2028), President-Elect (2026–2028)
+* Core Committee Member, 11<sup>th</sup> Conference of the International Society for Gesture Studies, Hong Kong, China, 2025–2027. 
 * Co-Chair, International Symposium on Language Science and Human Well-Being, Hong Kong, China, 2025–2026.
 * Co-Organizer, Symposium on Multidisciplinary Approaches to Language and Health Communication, Hong Kong, China, 2025–2026.
-* Core Committee Member, 11th Conference of the International Society for Gesture Studies, Hong Kong, China, 2025–2027. 
-* Co-Chair, Conference Program, 8th LSP & Professional Communication Conference, Hong Kong, China, 2024–2025.
-* Co-Chair, Organizing Committee, The Conflict Conference 2020, Austin, TX, USA, 2019–2020.
+* Co-Chair, Conference Program, 8<sup>th</sup> LSP & Professional Communication Conference, Hong Kong, China, 2024–2025.
 
 Professional Memberships
 -----
